@@ -2,10 +2,6 @@
 
 ##  Project Links
 
-
-
-https://hackothon-org.vercel.app/
-
 **GitHub Repository:**  
 https://github.com/shehanweersing/Hackothon-org
 
